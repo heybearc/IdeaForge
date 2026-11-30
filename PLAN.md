@@ -1,6 +1,6 @@
 # Plan — IdeaForge
 
-**Last Updated:** 2026-11-09
+**Last Updated:** 2026-11-30
 **Current Phase:** Idea selection
 
 ---
@@ -16,8 +16,8 @@
 
 ## Recently Completed
 
-- [x] `.cloudy-work` is on `main` at the recorded commit (2026-11-09)
-- [x] Face-and-voice companion promoted to MC for a local spike. Not built in this repo (2026-11-09)
+- [x] Face-and-voice companion cancelled. Card archived. Do not recreate the repo or the handoff (2026-11-11)
+- [x] `.cloudy-work` tracks the recorded governance commit (2026-11-09)
 - [x] October re-scores committed and governance synced (2026-10-20)
 - [x] MSP prospect search handed to cloudigan-quote-builder, not built here (2026-10-20)
 - [x] MRI order redirect evaluated (65) and assessed (69, spike_first) (2026-10-14)
@@ -50,9 +50,9 @@
 - Do not invent demand, intercept medical orders, or auto-send freelance bids.
 - Patients do not subscribe to MRI. Imaging centers would pay a platform fee plus a per-scan fee.
 - 2026-10-20: Cloudigan prospecting and large-account quoting belong in cloudigan-quote-builder. This lab does not build that.
-- 2026-11-09: The companion someone asked to build is a face and a live voice, adults only, wellness and not therapy. Kindroid and Replika already sell that. The spike belongs in a new repo.
+- 2026-11-11: The face-and-voice companion was cancelled. Do not spin up that repo.
 
 ## Not in scope
 
 - No STANDBY deploy. This app has no blue-green slot.
-- No new governance decision today. The companion stays a local spike until the face-and-voice page is worth keeping.
+- No new governance decision today. The cancelled companion stays archived.

@@ -1,6 +1,6 @@
 # IdeaForge Task State
 
-**Last updated:** 2026-11-09
+**Last updated:** 2026-11-30
 **Current branch:** main
 **Working on:** Idea lab — pharmacy transcript passed; waiting on one outsider
 
@@ -10,12 +10,11 @@
 **Show the pharmacy transcript to one entrepreneur who is not Cory** — PAUSED
 
 ### What I'm doing right now
-The pharmacy transcript still waits on one entrepreneur who is not Cory. The lab UI stays unbuilt. The face-and-voice companion was cancelled on 2026-11-11. `.cloudy-work` is on `main` at `8ebe84c`.
+The pharmacy transcript still waits on one entrepreneur who is not Cory. The lab UI stays unbuilt. The face-and-voice companion stays cancelled. `.cloudy-work` matches `19155d1`.
 
 ### Recent completions
 - ✅ (2026-11-11) AI companion cancelled. Card is `ideas/archive/2026-11-09-ai-companion.md`. Do not recreate the repo or the handoff
-- ✅ (2026-11-09) `.cloudy-work` fast-forwarded onto `main` at `8ebe84c`. Parent pointer unchanged
-- ✅ (2026-11-09) AI companion reviewed and promoted to MC. Later cancelled. This lab does not build it
+- ✅ (2026-11-09) `.cloudy-work` fast-forwarded onto the commit this repo records
 - ✅ (2026-10-20) October re-scores committed. Governance submodule synced
 - ✅ (2026-10-20) MSP prospect search handed to cloudigan-quote-builder. Not a lab build
 - ✅ (2026-10-14) Pharmacy fill-status transcript passed the lab bar. Archive. No card file written

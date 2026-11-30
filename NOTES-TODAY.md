@@ -1,5 +1,5 @@
 ---
-date: 2026-11-09
+date: 2026-11-30
 purpose: Scratchpad for today's discoveries (promote on /end-day)
 ---
 
