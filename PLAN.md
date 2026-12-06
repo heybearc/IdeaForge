@@ -1,17 +1,18 @@
 # Plan — IdeaForge
 
 **Last Updated:** 2026-12-06
-**Current Phase:** Idea selection
+**Current Phase:** 90-day Cloudigan sale
 
 ---
 
 ## Active Work
 
-**Current Focus:** Transcript passed. The next action is one outsider, not a build.
+**Current Focus:** One managed-IT agreement. Referrals, then one metro in Quote Builder. Ten hours a week.
 
 - [x] MRI order redirect — booking already exists (RadiologyAssist, Green Imaging, MDsave). No center calls for a new booking page (2026-10-14)
 - [x] IdeaForge lab — pharmacy fill-status transcript passed (2026-10-14). Opportunity 34, build 26, archive
-- [ ] One entrepreneur who is not Cory says whether they would pay to keep the lab (effort: S)
+- [ ] One Cloudigan agreement signed from a referral or one metro’s prospect list (effort: M, 90 days, 10 hrs/week)
+- [ ] One entrepreneur who is not Cory says whether they would pay to keep the lab (effort: S) — paused
 - [ ] Scope correction — one paid milestone, only if chosen (effort: S)
 
 ## Recently Completed
@@ -51,6 +52,7 @@
 - Patients do not subscribe to MRI. Imaging centers would pay a platform fee plus a per-scan fee.
 - 2026-10-20: Cloudigan prospecting and large-account quoting belong in cloudigan-quote-builder. This lab does not build that.
 - 2026-11-11: The face-and-voice companion was cancelled. Do not spin up that repo.
+- 2026-12-06: Next 90 days is one Cloudigan managed-IT client. Setaside, Flo Writa, and selling Quote Builder seats stay out of that window.
 
 ## Not in scope
 
