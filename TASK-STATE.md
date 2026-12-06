@@ -1,6 +1,6 @@
 # IdeaForge Task State
 
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-06
 **Current branch:** main
 **Working on:** Idea lab — pharmacy transcript passed; waiting on one outsider
 
@@ -10,7 +10,7 @@
 **Show the pharmacy transcript to one entrepreneur who is not Cory** — PAUSED
 
 ### What I'm doing right now
-The pharmacy transcript still waits on one entrepreneur who is not Cory. The lab UI stays unbuilt. The face-and-voice companion stays cancelled. `.cloudy-work` matches `19155d1`.
+The pharmacy transcript still waits on one entrepreneur who is not Cory. The lab UI stays unbuilt. The face-and-voice companion stays cancelled. `.cloudy-work` matches `4215a7d`.
 
 ### Recent completions
 - ✅ (2026-11-11) AI companion cancelled. Card is `ideas/archive/2026-11-09-ai-companion.md`. Do not recreate the repo or the handoff
