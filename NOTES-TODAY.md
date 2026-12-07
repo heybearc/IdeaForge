@@ -1,27 +1,24 @@
 ---
-date: 2026-12-06
+date: 2026-12-07
 purpose: Scratchpad for today's discoveries (promote on /checkpoint)
 ---
 
 ## Today
 
 ### Focus
-- Checkpoint only. No new lab work.
+- Setaside stays the build. Shop hunt filed no card.
 
 ### Discoveries / Notes
-- Pharmacy transcript still waits on one entrepreneur who is not Cory.
-- Face-and-voice companion stays cancelled. Do not recreate the repo or the handoff.
-- `.cloudy-work` matches `4215a7d`. No IdeaForge handoff file.
-- Flo Writa is the App Store name of ops-hub (personal calendar and tasks). It is not a product to sell.
-- Quote Builder v0.34 already keeps a company only when there is a reason to call. Do not port FactorPoint.
-- 90-day sale is one Cloudigan managed-IT agreement. About 10 hours a week. Clients so far came from referrals. Support can be remote. Each search is still one metro.
-- Week order: three referral asks, one metro’s Reach out rows, one note to referrers. Setaside marketing stays out.
+- The Monday page in `examples/monday-list/` is a sample to-do list for Pike Street Yard. It is not a product.
+- Jobber, Housecall Pro, and ServiceM8 already show the job, the person, the day, and whether it is paid. ServiceM8 starts free. A five-person crew is about $149.
+- 2026-12-07 shop pass closed tailor tickets, consignment payouts, horse board, shared kitchens, farriers, refrigerant logs, sign shops, and embroidery queues. Record is `knowledge-base/market-research/2026-12-06-app-hunt.md`.
+- Several of those start free or under $30 a month. No brainstorm card.
 
 ### Decisions to Promote
-- None.
+- None. Lab note is on `PLAN.md`: do not sell the Monday list, and do not start a shop-ticket repo.
 
 ### Blockers / Risks
 - None new. No STANDBY slot.
 
 ### Links / Commands
-- Next: show the pharmacy transcript to one outsider and write the answer on the idea file. 
+- Next: open Setaside and keep shipping the phone app. 

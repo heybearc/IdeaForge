@@ -1,16 +1,16 @@
 # IdeaForge Task State
 
-**Last updated:** 2026-12-06
+**Last updated:** 2026-12-07
 **Current branch:** main
-**Working on:** 90-day Cloudigan client — referrals, then one metro in Quote Builder
+**Working on:** Setaside. The 2026-12-07 shop hunt filed no new card.
 
 ---
 
 ## Current Task
-**One new Cloudigan managed-IT agreement in 90 days** — ACTIVE
+**Setaside stays the build. No second app from the shop hunt** — ACTIVE
 
 ### What I'm doing right now
-Ten hours a week. Referrals first, then one Quote Builder metro where current clients already sit, then one weekly note to referrers. Setaside stays the phone app. Flo Writa stays personal. Quote Builder is not sold as a login. The pharmacy outsider question stays paused. The lab UI stays unbuilt. The face-and-voice companion stays cancelled.
+The Monday page in `examples/monday-list/` is a sample of a to-do list. Jobber, Housecall Pro, and ServiceM8 already sell that job. The 2026-12-07 shop-ticket pass closed eight more jobs and filed no card. Do not start a repo for a tailor ticket, consignment payout, barn bill, kitchen booking, farrier route, refrigerant log, sign shop board, or embroidery queue. The Cloudigan 90-day sale stays a sales task, not a lab build. The pharmacy outsider question stays paused. The lab UI stays unbuilt. The face-and-voice companion stays cancelled.
 
 ### Recent completions
 - ✅ (2026-11-11) AI companion cancelled. Card is `ideas/archive/2026-11-09-ai-companion.md`. Do not recreate the repo or the handoff
@@ -20,10 +20,9 @@ Ten hours a week. Referrals first, then one Quote Builder metro where current cl
 - ✅ (2026-10-14) Pharmacy fill-status transcript passed the lab bar. Archive. No card file written
 
 ### Next steps
-1. List everyone who has referred a Cloudigan client. Ask three of them for one introduction to a company hiring an IT lead or an office lead
-2. Search one metro in Quote Builder, the metro where the most current clients sit. Decline rows that fail the existing rules. Call Reach out rows. Send the drafts yourself
-3. One note a week to those referrers naming the company you want. No Setaside marketing, no Flo Writa product, no Quote Builder seats in this window
-4. Pharmacy outsider question stays paused. Leave the lab UI until that answer is yes
+1. Keep building Setaside in `/Users/cory/Projects/setaside`. Do not scaffold a second app from this hunt
+2. Cloudigan sale, when selling: three referral asks, then one Quote Builder metro where current clients already sit. Send the drafts yourself
+3. Pharmacy outsider question stays paused. Leave the lab UI until that answer is yes
 
 ## Known Issues
 - IdeaForge is local on this Mac. There is no STANDBY or LIVE slot.
@@ -33,7 +32,7 @@ Ten hours a week. Referrals first, then one Quote Builder metro where current cl
 - Crypto DCA (87, January) and the signal aggregator (85, January) were re-scored 2026-10-14. Do not build either. Micro-investing (81.5, January) is archived at 37.0.
 
 ## Exact Next Command
-Ask three people who already sent you a Cloudigan client for one introduction each. Then run one Quote Builder metro search where those clients already are.
+Open Setaside and keep shipping the phone app. Do not start a shop-ticket repo.
 
 ## Open cards worth another look
 - MRI order redirect — 65, booking gap closed 2026-10-14. Do not build another booking page

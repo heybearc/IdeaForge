@@ -1,13 +1,13 @@
 # Plan — IdeaForge
 
-**Last Updated:** 2026-12-06
-**Current Phase:** 90-day Cloudigan sale
+**Last Updated:** 2026-12-07
+**Current Phase:** Setaside. Shop hunt closed.
 
 ---
 
 ## Active Work
 
-**Current Focus:** One managed-IT agreement. Referrals, then one metro in Quote Builder. Ten hours a week.
+**Current Focus:** Setaside. The 2026-12-07 hunt filed nothing. The Cloudigan agreement stays a sale, not a new app.
 
 - [x] MRI order redirect — booking already exists (RadiologyAssist, Green Imaging, MDsave). No center calls for a new booking page (2026-10-14)
 - [x] IdeaForge lab — pharmacy fill-status transcript passed (2026-10-14). Opportunity 34, build 26, archive
@@ -53,6 +53,7 @@
 - 2026-10-20: Cloudigan prospecting and large-account quoting belong in cloudigan-quote-builder. This lab does not build that.
 - 2026-11-11: The face-and-voice companion was cancelled. Do not spin up that repo.
 - 2026-12-06: Next 90 days is one Cloudigan managed-IT client. Setaside, Flo Writa, and selling Quote Builder seats stay out of that window.
+- 2026-12-07: The hosted Monday list is a to-do list. Do not sell it. Jobber, Housecall Pro, and ServiceM8 already cover a crew's week. The shop-ticket pass filed no card.
 
 ## Not in scope
 
