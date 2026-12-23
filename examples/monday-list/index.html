@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pike Street Yard — this week</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f1ea;
+      --card: #fffdf8;
+      --ink: #1c1915;
+      --muted: #6b645b;
+      --line: #e4ddd2;
+      --in: #1f6b45;
+      --in-bg: #e5f4eb;
+      --owed: #8a4b12;
+      --owed-bg: #f8ecd9;
+      --done: #8a847c;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #d9d3c8;
+      color: var(--ink);
+      font: 17px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .phone {
+      max-width: 420px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background: var(--bg);
+      padding: 20px 16px 32px;
+    }
+
+    .sample {
+      margin: 0 0 14px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: #efe6c8;
+      color: #5c4a1a;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: -0.03em;
+    }
+
+    .week {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .totals {
+      display: flex;
+      gap: 8px;
+      margin: 16px 0;
+    }
+
+    .total {
+      flex: 1;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .total b {
+      display: block;
+      font-size: 22px;
+      letter-spacing: -0.03em;
+    }
+
+    .total span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    li {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+    }
+
+    li.done .job,
+    li.done .meta { color: var(--done); }
+
+    li.done .job { text-decoration: line-through; }
+
+    .job {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 650;
+    }
+
+    .meta {
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .money {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .money.in { background: var(--in-bg); color: var(--in); }
+    .money.owed { background: var(--owed-bg); color: var(--owed); }
+
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 12px;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      background: var(--ink);
+      color: #fff;
+    }
+
+    li.done button {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <main class="phone">
+    <p class="sample">Sample. These names are fake.</p>
+    <h1>Pike Street Yard</h1>
+    <p class="week">Week of December 7</p>
+    <div class="totals">
+      <div class="total"><b id="open-count">6</b><span>still to do</span></div>
+      <div class="total"><b id="owed-count">$675</b><span>not in yet</span></div>
+    </div>
+    <ul id="list"></ul>
+  </main>
+  <script>
+    const rows = [
+      { job: "Maple Ave mow and edge", who: "Luis", day: "Mon", owed: 0, done: false },
+      { job: "Cedar Court leaf haul", who: "Ana", day: "Mon", owed: 180, done: false },
+      { job: "River St hedge", who: "Luis", day: "Tue", owed: 0, done: true },
+      { job: "Oak Lane irrigation check", who: "Ben", day: "Tue", owed: 95, done: false },
+      { job: "Depot lot snow stakes", who: "Ana", day: "Wed", owed: 0, done: false },
+      { job: "Hilltop mulch", who: "Ben", day: "Wed", owed: 240, done: false },
+      { job: "School path blow-off", who: "Luis", day: "Thu", owed: 0, done: true },
+      { job: "Clinic beds winter cut", who: "Ana", day: "Fri", owed: 160, done: false }
+    ];
+
+    const list = document.querySelector("#list");
+
+    function moneyLabel(owed) {
+      return owed ? "Owed $" + owed : "In";
+    }
+
+    function render() {
+      const open = rows.filter((row) => !row.done).length;
+      const owed = rows.reduce((sum, row) => sum + row.owed, 0);
+      document.querySelector("#open-count").textContent = String(open);
+      document.querySelector("#owed-count").textContent = "$" + owed;
+      list.innerHTML = "";
+      rows.forEach((row, index) => {
+        const item = document.createElement("li");
+        item.className = row.done ? "done" : "";
+        const copy = document.createElement("div");
+        const job = document.createElement("p");
+        job.className = "job";
+        job.textContent = row.job;
+        const meta = document.createElement("p");
+        meta.className = "meta";
+        meta.textContent = row.who + " · " + row.day;
+        const money = document.createElement("span");
+        money.className = "money " + (row.owed ? "owed" : "in");
+        money.textContent = moneyLabel(row.owed);
+        copy.append(job, meta, money);
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = row.done ? "Undo" : "Done";
+        button.addEventListener("click", () => {
+          row.done = !row.done;
+          render();
+        });
+        item.append(copy, button);
+        list.append(item);
+        button.dataset.index = String(index);
+      });
+    }
+
+    render();
+  </script>
+</body>
+</html>

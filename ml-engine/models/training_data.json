@@ -240,5 +240,27 @@
     "actual_revenue_30d": 0,
     "actual_revenue_90d": 0,
     "actual_revenue_1y": 0
+  },
+  {
+    "idea_id": "2026-12-06-setaside",
+    "date_evaluated": "2026-12-06T16:37:09.435517",
+    "category": "consumer-app",
+    "scores": {
+      "market_demand": 7,
+      "technical_feasibility": 9,
+      "time_to_revenue": 6,
+      "scalability": 8,
+      "initial_investment": 10,
+      "competitive_advantage": 3,
+      "automation_potential": 8,
+      "recurring_revenue": 10
+    },
+    "total_score": 72.0,
+    "success_probability": 79.2,
+    "recommendation": "Validate Market",
+    "outcome": "pending",
+    "actual_revenue_30d": 0,
+    "actual_revenue_90d": 0,
+    "actual_revenue_1y": 0
   }
 ]
